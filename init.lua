@@ -45,6 +45,7 @@ vim.api.nvim_create_autocmd({ "FileType" }, {
     "xml",
     "sql",
     "css",
+    "jsonc",
   },
   callback = function()
     vim.opt.tabstop = 2
