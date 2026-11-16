@@ -30,6 +30,7 @@ vim.opt.relativenumber = true
 vim.opt.showmode = false
 vim.opt.scrolloff = 10
 vim.opt.laststatus = 3
+vim.opt.shell = "bash"
 
 -- Special filetype cases for 2 space indent
 vim.api.nvim_create_autocmd({ "FileType" }, {
