@@ -311,6 +311,7 @@ vim.keymap.set("n", "<leader>fw", function()
 end, { desc = "Grep files by current [W]ord" })
 vim.keymap.set("n", "<leader>fd", require("snacks").picker.diagnostics_buffer,
   { desc = "[D]iagnostics in the current buffer" })
+vim.keymap.set("n", "<leader>fm", require("snacks").picker.marks, { desc = "Pick [M]arks" })
 vim.keymap.set("n", "<leader>r", function()
   require("pz/format").pz_format(vim.api.nvim_get_current_buf())
 end, { desc = "Fo[r]mat" })
