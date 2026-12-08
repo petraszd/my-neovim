@@ -392,7 +392,6 @@ local servers = {
   gopls = {},
   gdscript = {},
   ols = {},
-  omnisharp = {},
   rust_analyzer = {
     ["rust-analyzer"] = {
       cargo = {
@@ -443,13 +442,6 @@ local config_overrides = {
     local capabilities = require("cmp_nvim_lsp").default_capabilities(lsp_capabilities)
     capabilities.textDocument.completion.completionItem.snippetSupport = true
     config.capabilities = capabilities
-    return config
-  end,
-
-  omnisharp = function(config)
-    local brew_prefix = string.gsub(vim.fn.system("brew --prefix"), "\n", "")
-    local omnisharp_exe = brew_prefix .. "/bin/omnisharp/OmniSharp.exe"
-    config.cmd = { "mono", omnisharp_exe }
     return config
   end,
 
