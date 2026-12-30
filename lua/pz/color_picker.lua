@@ -108,5 +108,3 @@ _M.open = function(bufnr)
 end
 
 return _M
-
-

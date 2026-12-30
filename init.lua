@@ -332,6 +332,10 @@ vim.keymap.set("n", "<F2>", function()
   end
 end, { desc = "Scratchpad" })
 
+vim.keymap.set("n", "<F5>", function()
+  require("pz/copy_pytest_testid").copy(0)
+end, { desc = "Copy pytest testid to system clipboard" })
+
 vim.keymap.set('n', '<leader>rr', function()
   if package.loaded["pz/color_picker"] then
     package.loaded["pz/color_picker"] = nil
