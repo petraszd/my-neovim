@@ -17,7 +17,7 @@ local function get_testid(bufnr)
         local func_name = vim.treesitter.get_node_text(name_node, bufnr)
         if func_name:sub(1, 5) == "test_" then
           local path = vim.fn.fnamemodify(vim.api.nvim_buf_get_name(bufnr), ":.")
-          return path .. ":" .. func_name
+          return path .. "::" .. func_name
         end
       end
     end
